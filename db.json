@@ -1,0 +1,19 @@
+{
+  "users": [
+    {
+      "id": "68ac",
+      "name": "John Doe",
+      "email": "john@def.com",
+      "phone": "1122334455",
+      "imgUrl": "https://images.icon-icons.com/3446/PNG/512/profile_user_avatar_people_icon_219228.png"
+    },
+    {
+      "id": "3723",
+      "name": "Bob Smite",
+      "email": "bob@lmn.com",
+      "phone": "7788994455",
+      "imgUrl": "https://images.icon-icons.com/3446/PNG/512/profile_user_avatar_people_icon_219228.png"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
